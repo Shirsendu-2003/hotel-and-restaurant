@@ -1,0 +1,8 @@
+{
+  "name": "Aurelia Dining & Room POS",
+  "description": "Enterprise Hotel & Restaurant QR Table & Room Ordering, Kitchen Display System (KDS), Waiter Alerts, Dual-Mode Billing, and Operations Dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
